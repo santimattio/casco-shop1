@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="ASSENT/style.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"> </script>
+    <header>
+        <h1>
+            CASCO SHOP
+        </h1>
+        <img src="IMAGENES/path932.png" alt="DOK"
+        width="12%" class="imf">
+    </header>
+    <nav>
+        <ul>
+            <a href="index.html"><button type="button" class="btn btn-primary">CATALOGO</button></a>
+          </ul>
+          <ul>
+          
+            <a href="nosotros.html"><button type="button" class="btn btn-primary">NOSOTROS</button></a>
+          
+          </ul>
+          
+          <ul>
+  
+            <a href="carrito.html"><button type="button" class="btn btn-primary">CARRITO</button></a>
+          </ul>
+    </nav>
+
+    <main>
+        <div id="carrito"></div>
+            <form >
+              <label for="Nombre">Nombre</label>
+              <input type="text" id="Nombre">
+              <br>
+              <label for="Apellido">Apellido</label>
+              <input type="text" id="Apellido">
+              <br>
+              <label for="Direccion">Direccion</label>
+              <input type="text" id="Direccion">
+              <br>
+              <select name="ciudad" id="ciudad">
+                <option value="San Francisco">San Francisco</option>
+                <option value="Devoto">Devoto</option>
+                <option value="Santa Fe">Santa Fe</option>
+                <option value="Cordoba">Cordoba</option>
+              </select>
+            </form>
+
+          
+        
+
+        <button onclick="comprar()" class="btn btn-success">Comprar</button>
+        <script src="script.js"></script>
+
+    </main>
+
+
+</body>
+</html>
